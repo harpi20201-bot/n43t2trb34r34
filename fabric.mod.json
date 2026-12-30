@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "waterweb",
+  "version": "1.1",
+  "name": "WaterWeb",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.waterweb.WaterWebClient"] },
+  "depends": { "minecraft": "1.21.4", "fabric-api": "*" }
+}
